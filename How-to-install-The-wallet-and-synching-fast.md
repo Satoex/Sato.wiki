@@ -1,2 +1,0 @@
-Go to releases page and download the last wallet v 1.1.1
-unzip and start installation,once you see the wallet loading wait until it fully synching,if you still facing problem to load blocks,close the wallet,go to the sato folder and unzip there the file botstrap you find in the realeses page "two folders chainstate and blocks",restart the wallet,and wait fully synching of haeders,thats all
