@@ -5,7 +5,7 @@ Download here your wallet
 start the wallet and let it creates the installation folder, now stop the wallet, check where is installed in windows  %Appdata%/sato or Linux (Ubuntu) ~/.sato
 
 Now back to release page  "release":https://github.com/Satoex/Sato/releases/tag/v1.1.5
-and download the file botstrap.zip, unzip it into sato folder "it will replace the folers chainstate and blocks, then create also a new file call it sato.conf, open it and past these:
+and download the file botstrap.zip, unzip it into sato folder "it will replace the folders chainstate and blocks, then create also a new file call it sato.conf, open it and past these:
 addnode=144.126.143.183:3333
 addnode=207.244.250.197:3333
 addnode=173.249.40.91:3333
