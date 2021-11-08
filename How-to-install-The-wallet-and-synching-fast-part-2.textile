@@ -15,3 +15,6 @@ addnode=[2001:19f0:5:4d92:5400:3ff:fe67:4696]:3333
 addnode=95.93.62.32:3333
 addnode=87.106.124.43:3333
 addnode=188.79.252.6:3333
+
+Save it and close
+now run your sato wallet and you will see it fully synched in a few minutes,enjoy!
