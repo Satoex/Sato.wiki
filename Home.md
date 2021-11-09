@@ -1,1 +1,1 @@
-Welcome to the Sato wiki!
+# Welcome to the Sato wiki!
