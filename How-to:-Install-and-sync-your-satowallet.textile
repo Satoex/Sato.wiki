@@ -54,7 +54,7 @@ addnode=188.79.252.6:3333
 Instead of adding the bootstrap folders to <b>"AppData\Roaming\Sato\"</b> as you do in Windows,
 add it to your <b>"/home/username/.sato/"</b> folder. 
 
-<h3>That´s it... </h3>
+<b>That´s it... </b>
 Now you can start you wallet and wait a few minutes until everything is loaded...
 The time depends on how old the bootstrap is.
 
