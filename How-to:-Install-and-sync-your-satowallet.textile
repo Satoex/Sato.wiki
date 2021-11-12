@@ -15,7 +15,7 @@ Download the latest "release":https://github.com/Satoex/Sato/releases/tag/v1.1.5
 Download the latest bootstrap "release":https://github.com/Satoex/Sato/releases/tag/v1.1.5, you will find it right under the satowallet file.
 
 * unzip bootstrap.zip
-* copy both maps "blocks" and "chainstate" <b>(Ctrl + A, Ctrl + C)</b>
+* copy both folders "blocks" and "chainstate" <b>(Ctrl + A, Ctrl + C)</b>
 * Open your windows filemanager <b>(Windows Key + E)</b>
 * In the adressbar write: AppData\Roaming\Sato\ <b>(Press Enter)</b>
 * Now paste the folders into the "sato" folder. <b>(Ctril + V)</b>
