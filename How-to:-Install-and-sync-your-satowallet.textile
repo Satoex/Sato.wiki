@@ -54,10 +54,13 @@ Download the latest bootstrap "release":https://github.com/Satoex/Sato/releases/
 
 * unzip botstrap.zip -d bootstrap/; cd bootstrap
 * cp -r *  ~/sato/
+
+<i>Now you have installed the bootstrap file with your wallet.</i>
+
+<h3>Step 3.) Add nodes to your wallet</h3>
 * nano ~/sato/sato.conf
 * Save <b>(Ctrl+X, press y)</b>
 
-<h3>Step 3.) Add nodes to your wallet</h3>
 Cut & Paste
 ```
 addnode=144.126.143.183:3333
@@ -72,7 +75,6 @@ addnode=188.79.252.6:3333
 ```
  
 
-<i>Now you have installed the bootstrap file with your wallet.</i>
 
 <b>That´s it... </b>
 Now you can start you wallet and wait a few minutes until everything is loaded...
