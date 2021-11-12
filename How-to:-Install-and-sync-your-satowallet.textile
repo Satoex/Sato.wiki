@@ -22,7 +22,7 @@ Download the latest bootstrap "release":https://github.com/Satoex/Sato/releases/
 
 <i>Now you have installed the bootstrap file with your wallet.</i>
 
-<h3>Step 3.) Add more nodes to your wallet</h3>
+<h3>Step 3.) Add nodes to your wallet</h3>
 
 <i>Open the folder where you installed your wallet. (If you cant find it search for sato-qt.exe)</i>
 
@@ -57,7 +57,7 @@ Download the latest bootstrap "release":https://github.com/Satoex/Sato/releases/
 * nano ~/sato/sato.conf
 * Save <b>(Ctrl+X, press y)</b>
 
-<h3>Step 3.) Add more nodes to your wallet</h3>
+<h3>Step 3.) Add nodes to your wallet</h3>
 Cut & Paste
 ```
 addnode=144.126.143.183:3333
