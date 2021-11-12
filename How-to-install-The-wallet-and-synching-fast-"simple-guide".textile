@@ -1,11 +1,38 @@
-Hello
-if you are here something went wrong with installation, so all you have to do is to follow these instructions step by step , and you will have your sato wallet up and running in some minutes.
-Download here your wallet
-"release":https://github.com/Satoex/Sato/releases/tag/v1.1.5
-start the wallet and let it creates the installation folder, now stop the wallet, check where is installed in windows  %Appdata%/sato or Linux (Ubuntu) ~/.sato
+<h1>How-to: Install and sync your satowallet</h1>
 
-Now back to release page  "release":https://github.com/Satoex/Sato/releases/tag/v1.1.5
-and download the file botstrap.zip, unzip it into sato folder "it will replace the folders chainstate and blocks, then create also a new file call it sato.conf, open it and past these:
+<b>Follow this 3 easy steps and you are ready to go.</b>
+<i>(If you have installed your wallet already, skip step 1.)</i>
+
+<h3>Step 1.) Install your satowallet</h3>
+Download the latest "release":https://github.com/Satoex/Sato/releases/tag/v1.1.5 of the Sato Wallet.
+
+* unzip the satowallet
+* install the wallet 
+* start the wallet (just so it creates the installation folders.)
+* stop the wallet
+
+<h1>Windows Users</h1>
+
+<h3>Step 2.) Install the bootstrap</h3>
+Download the latest bootstrap "release":https://github.com/Satoex/Sato/releases/tag/v1.1.5, you will find it right under the satowallet file.
+
+* unzip bootstrap.zip
+* copy both maps "blocks" and "chainstate" <b>(Ctrl + A, Ctrl + C)</b>
+* Open your windows filemanager <b>(Windows Key + E)</b>
+* In the adressbar write: AppData\Roaming\Sato\ <b>(Press Enter)</b>
+* Now paste the folders into the "sato" folder. <b>(Ctril + V)</b>
+
+<i>Now you have installed the bootstrap file with your wallet.</i>
+
+<h3>Step 3.) Add more nodes to your wallet</h3>
+
+<i>Open the folder where you installed your wallet. (If you cant find it search for sato-qt.exe)</i>
+
+* Right click and create a new text document.
+  - <b>Open the text document and paste the text under:</b>
+
+
+```
 addnode=144.126.143.183:3333
 addnode=207.244.250.197:3333
 addnode=173.249.40.91:3333
@@ -15,6 +42,26 @@ addnode=[2001:19f0:5:4d92:5400:3ff:fe67:4696]:3333
 addnode=95.93.62.32:3333
 addnode=87.106.124.43:3333
 addnode=188.79.252.6:3333
+```
 
-Save it and close
-now run your sato wallet and you will see it fully synched in a few minutes,enjoy!
+* Click "Archive"
+* Click "Save as..."
+* Click in the file-format scroll-down menu and change to "All"
+* Save file as sato.conf
+
+<h1>Linux users</h1>
+
+Instead of adding the bootstrap folders to <b>"AppData\Roaming\Sato\"</b> as you do in Windows,
+add it to your <b>"/home/username/.sato/"</b> folder. 
+
+<h3>That´s it... </h3>
+Now you can start you wallet and wait a few minutes until everything is loaded...
+The time depends on how old the bootstrap is.
+
+<b>
+//
+Best Regards
+TEAM SATO
+
+
+</b>
