@@ -1,5 +1,3 @@
-<h1>How-to: Install and sync your satowallet</h1>
-
 <b>Follow this 3 easy steps and you are ready to go.</b>
 <i>(If you have installed your wallet already, skip step 1.)</i>
 
