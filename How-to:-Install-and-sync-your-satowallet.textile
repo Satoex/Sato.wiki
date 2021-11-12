@@ -49,8 +49,29 @@ addnode=188.79.252.6:3333
 
 <h1>Linux users</h1>
 
-Instead of adding the bootstrap folders to <b>"AppData\Roaming\Sato\"</b> as you do in Windows,
-add it to your <b>"/home/username/.sato/"</b> folder. 
+<h3>Step 2.) Install the bootstrap</h3>
+Download the latest bootstrap "release":https://github.com/Satoex/Sato/releases/tag/v1.1.5, you will find it right under the satowallet file.
+
+* unzip botstrap.zip -d bootstrap/; cd bootstrap
+* cp * ~/sato/
+* nano ~/sato/sato.conf
+
+<h3>Step 3.) Add more nodes to your wallet</h3>
+Cut & Paste
+```
+addnode=144.126.143.183:3333
+addnode=207.244.250.197:3333
+addnode=173.249.40.91:3333
+addnode=216.158.229.196:3333
+addnode=108.61.191.131:3333
+addnode=[2001:19f0:5:4d92:5400:3ff:fe67:4696]:3333
+addnode=95.93.62.32:3333
+addnode=87.106.124.43:3333
+addnode=188.79.252.6:3333
+```
+ 
+
+<i>Now you have installed the bootstrap file with your wallet.</i>
 
 <b>That´s it... </b>
 Now you can start you wallet and wait a few minutes until everything is loaded...
