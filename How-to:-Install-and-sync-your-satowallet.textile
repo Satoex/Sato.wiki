@@ -59,7 +59,6 @@ Download the latest bootstrap "release":https://github.com/Satoex/Sato/releases/
 
 <h3>Step 3.) Add nodes to your wallet</h3>
 * nano ~/sato/sato.conf
-* Save <b>(Ctrl+X, press y)</b>
 
 Cut & Paste
 ```
@@ -74,6 +73,7 @@ addnode=87.106.124.43:3333
 addnode=188.79.252.6:3333
 ```
  
+* Save <b>(Ctrl+X, press y)</b>
 
 
 <b>That´s it... </b>
