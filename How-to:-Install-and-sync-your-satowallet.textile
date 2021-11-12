@@ -53,8 +53,9 @@ addnode=188.79.252.6:3333
 Download the latest bootstrap "release":https://github.com/Satoex/Sato/releases/tag/v1.1.5, you will find it right under the satowallet file.
 
 * unzip botstrap.zip -d bootstrap/; cd bootstrap
-* cp * ~/sato/
+* cp -r *  ~sato/
 * nano ~/sato/sato.conf
+* Save <b>(Ctrl+X, press y)</b>
 
 <h3>Step 3.) Add more nodes to your wallet</h3>
 Cut & Paste
