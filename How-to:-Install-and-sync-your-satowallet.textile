@@ -17,7 +17,7 @@ Download the latest bootstrap "release":https://github.com/Satoex/Sato/releases/
 * unzip bootstrap.zip
 * copy both folders "blocks" and "chainstate" <b>(Ctrl + A, Ctrl + C)</b>
 * Open your windows filemanager <b>(Windows Key + E)</b>
-* In the adressbar write: "%AppData%\Sato\" <b>(Press Enter)</b>
+* In the adressbar write: <pre><code>%AppData%\Sato\</code></pre> <b>(Press Enter)</b>
 * Now paste the folders into the "sato" folder. <b>(Ctril + V)</b>
 
 <i>Now you have installed the bootstrap file with your wallet.</i>
